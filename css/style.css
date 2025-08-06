@@ -1,0 +1,64 @@
+body {
+    margin: 10%;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.cuerpo {
+    background-color: #2d3e50;
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    width: 90%;
+    max-width: 550px;
+    transform: translateY(-80px);
+}
+
+.cuerpo .nombre {
+    color: #b0b9c670;
+    font-size: 13px;
+}
+
+.cuerpo h1 {
+    font-size: 2.5em;
+    margin: 10px 0;
+}
+
+.nav a {
+    color: #d0d7ff;
+    text-decoration: underline;
+    margin: 0 5px;
+}
+
+.nav a.sobreMi {
+    text-decoration: underline;
+    text-decoration-color: #1f92aff1;
+}
+
+a.proyectos {
+    text-decoration: underline;
+    text-decoration-color: #e53835dc;
+}
+
+a.contacto {
+    text-decoration: underline;
+    text-decoration-color: #0289d1f6;
+}
+
+.cuerpo p {
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #b0b9c6;
+}
+.cuerpo span {
+    font-size: 0.8em;
+}
