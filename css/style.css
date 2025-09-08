@@ -59,6 +59,15 @@ a.contacto {
     font-size: 0.9em;
     color: #b0b9c6;
 }
+
 .cuerpo span {
     font-size: 0.8em;
+}
+
+@media (max-width: 1000px) {
+
+    body {
+        margin: 0;
+        justify-content: center;
+    }
 }
