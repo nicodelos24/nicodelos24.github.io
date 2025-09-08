@@ -1,5 +1,5 @@
 body {
-    margin: 10%;
+    margin: 11.7%;
     font-family: 'Segoe UI', sans-serif;
     background: #f0f2f5;
     display: flex;
@@ -64,7 +64,7 @@ a.contacto {
     font-size: 0.8em;
 }
 
-@media (max-width: 1000px) {
+@media (max-width: 990px) {
 
     body {
         margin: 0;
